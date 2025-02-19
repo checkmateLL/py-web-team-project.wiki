@@ -19,6 +19,8 @@ export PYTHONPATH=/path/to/your/py-web-team-project
 ```
 ```
 docker-compose exec web alembic revision --autogenerate -m "Initial migration"
+```
+```
 docker-compose exec web alembic upgrade head
 ```
 <img width="1057" alt="Снимок экрана 2025-02-18 в 14 32 03" src="https://github.com/user-attachments/assets/9520aeb5-4306-4ee6-b27e-a78f566c7380" />
