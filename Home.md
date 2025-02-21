@@ -30,3 +30,7 @@ Open URL
 ```
 http://localhost:8000/
 ```
+## If delete volumes
+```
+docker-compose down -v
+```
