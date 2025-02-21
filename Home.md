@@ -9,7 +9,7 @@ Create Image
 ```
 docker build -t py-web-team-project-web:latest .
 ```
-Create and start docker-compose with fastapi application 
+Create and start docker-compose
 ```
 docker-compose up -d
 ```
